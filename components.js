@@ -5,9 +5,9 @@ class SiteHeader extends HTMLElement {
         this.innerHTML = `
             <header>
                 <nav>
-                    <a href="/" id="home-button"><b>matt kalman</b></a>
-                    <a href="experience">experience</a>
-                    <a href="https://github.com/matt-kalman" target="_blank">github</a>
+                    <a href="/" id="home-button"><b>Matt Kalman</b></a>
+                    <a href="experience">Experience</a>
+                    <a href="https://github.com/matt-kalman" target="_blank">GitHub</a>
                 </nav>
             </header>
         `;
