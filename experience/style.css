@@ -1,0 +1,17 @@
+.columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.col-left {
+	text-align: left;
+}
+
+.col-right {
+	text-align: right;
+}
+
+#work-experience {
+	max-width: 1200px;
+	margin-inline: auto;
+}
