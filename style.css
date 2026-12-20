@@ -6,8 +6,8 @@ body {
     font-family: "Roboto Slab", serif;
 }
 
-#sammich {
-	max-width: 100%;
+#headshot {
+	max-width: 350px;
 	height: auto;
 	display: block;
 }
@@ -30,6 +30,11 @@ nav {
 	margin-left: auto;
 }
 
+footer {
+    text-align: center;
+    padding: 20px;
+}
+
 button {
     background-color: white;
     border: none;
@@ -42,4 +47,26 @@ button a {
 
 h2, h3, p {
     margin: 0;
+}
+
+.box-wrapper {
+	max-width: 1200px;
+	margin-inline: auto;
+}
+
+.columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.col-left {
+	text-align: left;
+}
+
+.col-right {
+	text-align: right;
+}
+
+.home-col {
+    padding: 0 50px;
 }
