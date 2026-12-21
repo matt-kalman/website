@@ -57,9 +57,9 @@ h2, h3, p {
 .columns {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    text-align: left;
+    justify-items: start;
 }
 
-.columns : :nth-child(even) {
-    text-align: right;
+.columns > :nth-child(even) {
+    justify-self: end;
 }
