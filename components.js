@@ -18,7 +18,7 @@ class SiteFooter extends HTMLElement {
     connectedCallback() {
         this.innerHTML = `
             <footer>
-                <p>&copy; ${currentYear} Matt Kalman &middot; Hosted using nginx on an old Dell Inspiron in my basement</p>
+                <p>&copy; ${currentYear} Matthew Kalman &middot; Hosted using nginx on an old Dell Inspiron in my basement</p>
             </footer>
         `;
     }
