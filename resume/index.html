@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
@@ -48,6 +49,7 @@
 
         h2 {
             font-size: 14px;
+            padding-bottom: 4px;
         }
 
         p, li {
@@ -120,26 +122,21 @@
                 <p>Anticipated Graduation: June 2027</p>
 
                 <p><em>Bachelor of Science in Computer Science</em></p>
-                <p>Philadelphia, PA</p>
+                <p class="bottom-bullet">Philadelphia, PA</p>
             </div>
-        </section>
 
-        <section>
-            <h2>Relevant Coursework</h2>
+            <p><b>Relevant Coursework</b></p>
 
             <div class="columns">
                 <ul>
-                    <li>Advanced Programming Tools and Techniques</li>
-                    <li>Discrete Mathematics</li>
+                    <li>Advanced Programming Tools &amp; Techniques</li>
                     <li>Systems Architecture</li>
-                    <li>Computer Game Design & Development</li>
-                    <!-- <li>Linear Algebra</li> -->
-                    <li>Software Verification & Validation</li>
+                    <li>Computer Game Design &amp; Development</li>
+                    <li>Software Verification &amp; Validation</li>
                 </ul>
                 <ul style="text-align: left;">
                     <li>Computing and Informatics Design I, II, III</li>
-                    <!-- <li>Calculus I, II, III</li> -->
-                    <li>Data Structures and Algorithms</li>
+                    <li>Data Structures &amp; Algorithms</li>
                     <li>Database Systems</li>
                     <li>Software Design</li>
                 </ul>
@@ -151,17 +148,16 @@
 
             <div class="skills columns">
                 <div>
-                    <p><b>Languages:</b> Python, C, C++, C#, Java, <!-- Racket, -->Haskell, RISC-V Assembly</p>
-                    <p><b>Web & Data:</b> HTML, CSS, JavaScript, SQL, React</p>
+                    <p><b>Languages:</b> Python, C, C++, C#, Java, Haskell, RISC-V Assembly</p>
+                    <p><b>Web &amp; Data:</b> HTML, CSS, JavaScript, SQL, React</p>
                     <p><b>Scripting:</b> Bash, PowerShell, Batch</p>
                     <p><b>Development:</b> Git, GitHub, Azure DevOps, Visual Studio, VS Code</p>
                     <p><b>Operating Systems:</b> Windows, macOS, Debian/Ubuntu, FreeBSD</p>
                 </div>
                 <div style="text-align: left;">
-                    <p><b>Cloud & Data:</b> AWS, PostgreSQL, Snowflake, SSMS, Tableau</p>
-                    <p><b>IT Administration:</b> Active Directory, Microsoft Deployment Toolkit, JAMF, NinjaOne, Kaseya</p> 
-                    <p><b>Service Desk:</b> ServiceNow, TeamDynamix</p>
-                    <p><b>Other Software:</b> Microsoft Office, nginx, Samba, OPNsense, Unity</p>
+                    <p><b>Cloud &amp; Data:</b> AWS, PostgreSQL, Snowflake, SSMS, Tableau</p>
+                    <p><b>IT Administration &amp; Service Desk:</b> Active Directory, Microsoft Deployment Toolkit, JAMF, NinjaOne, Kaseya, ServiceNow, TeamDynamix</p> 
+                    <p><b>Other Software:</b> Microsoft Office, Unity, nginx, Samba, OPNsense</p>
                 </div>
             </div>
         </section>
@@ -173,15 +169,14 @@
                 <p><b>Continental Finance Company</b></p>
                 <p>April &mdash; September 2026</p>
 
-                <p><em>Software Engineer</em></p>
+                <p><em>Software Engineer Co-op</em></p>
                 <p>Wilmington, DE</p>
             </div>
             <ul>
-                <li>Architected and deployed an updated applicant identity verification application built with React, improving usability on mobile devices which makes up ~90% of website traffic</li>
+                <li>Architected and deployed an updated applicant identity verification application built with React, improving usability on mobile devices which makes up ~90% of website traffic. Presented completed application to company’s executive board</li>
                 <li>Migrated AWS infrastructure from Elastic Beanstalk to Lambda, allowing for code to only run when needed instead of 24/7, cutting compute costs by ~50%</li>
-                <li>Presented applicant identity verification application to company’s executive board, giving a slideshow and demoing the completed product</li>
                 <li>Developed financial service APIs using C#, enabling the exchange of data between internal systems and the user</li>
-                <li>Managed SQL server databases through SSMS, running queries and ensuring that data was being stored properly in the correct tables</li>
+                <li>Queried SQL server databases through SSMS, ensuring that data was being stored properly in the correct tables</li>
                 <li class="bottom-bullet">Managed work items through Azure DevOps, isolated development through Git branches, and merged pull requests in Azure Repos, allowing for increased workflow efficiency</li>
             </ul>
 
@@ -189,7 +184,7 @@
                 <p><b>Philadelphia College of Osteopathic Medicine</b></p>
                 <p>April &mdash; September 2025</p>
 
-                <p><em>Information Technology Services Technician</em></p>
+                <p><em>Information Technology Services Technician Co-op</em></p>
                 <p>Philadelphia, PA</p>
             </div>
             <ul>
@@ -204,7 +199,7 @@
                 <p><b>iSoftStone (Consultant for Tapestry, Inc.)</b></p>
                 <p>April &mdash; September 2024</p>
 
-                <p><em>Application Management Services Team Member</em></p>
+                <p><em>Application Management Services Team Member Co-op</em></p>
                 <p>Bellevue, WA (Remote)</p>
             </div>
             <ul>
@@ -237,13 +232,13 @@
                 <p><b>Little Alchemist's Mishaps</b></p>
                 <p>September 2026 &mdash; present</p>
                 
-                <p><em>Drexel University</em></p>
+                <p><em>Drexel University Senior Capstone</em></p>
                 <p>Philadelphia, PA</p>
             </div>
             <ul>
-                <li>Developing a potion making role-playing game in Unity where users interact with customers and create their desired potion</li>
-                <li>Attending weekly meetings ensuring all team members complete assigned tasks by the sprint deadline</li>
-                <li>Collaborating in a team of 14, consisting of 6 developers, 5 game designers, 1 animator, and 2 musicians</li>
+                <li>Develop a potion making role-playing game in Unity where users interact with customers and create their desired potions</li>
+                <li>Script game mechanics using C#, allowing data variables to be displayed on the UI properly</li>
+                <li class="bottom-bullet">Collaborate in a team of 14, consisting of 6 developers, 5 game designers, 1 animator, and 2 musicians</li>
             </ul>
 
             <div class="columns">
