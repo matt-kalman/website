@@ -7,7 +7,7 @@ class SiteHeader extends HTMLElement {
                 <nav>
                     <a href="/" id="home-button"><b>Matt Kalman</b></a>
                     <a href="https://github.com/matt-kalman" target="_blank" class="nav-right">Code</a>
-                    <a href="/resume" target="_blank">Resume</a>
+                    <a href="/contact">Contact</a>
                 </nav>
             </header>
         `;
